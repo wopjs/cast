@@ -48,6 +48,11 @@
     }
   ],
   "license": "MIT",
+  "overrides": {
+    "typedoc": {
+      "minimatch": "^11.0.9"
+    }
+  },
   "devDependencies": {
     "@types/node": "^26.1.0",
     "@vitest/coverage-v8": "^5.0.2",
